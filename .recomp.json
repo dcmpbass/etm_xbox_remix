@@ -1,0 +1,28 @@
+{
+  "game": "Enter the Matrix",
+  "system": "Xbox",
+  "type": "decomp",
+  "project": "etm_xbox_remix",
+  "status": "exploring",
+  "approach": "Recover readable source and compare compiled functions against the original program.",
+  "notes": "Snapshot 2026-12-19: 3,748/10,303 rows marked matched; 109,654/2,620,689 recorded bytes (4.18%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "x-draft-version": "v1.02",
+  "x-publication-approved": true,
+  "x-disposition": "published",
+  "original": {
+    "serial": "49470022",
+    "sha1": "3e1c9c3e27797bec3824a00a9a75867ebd3fdb9d"
+  },
+  "x-board-progress": {
+    "captured_utc": "2026-12-19T03:16:22.060990+00:00",
+    "functions": 10303,
+    "matched_functions": 3748,
+    "bytes": 2620689,
+    "matched_bytes": 109654,
+    "unknown_or_invalid_sizes": 0,
+    "missing_addresses": 0,
+    "matched_with_nonzero_best_score": 0,
+    "matched_without_source": 0
+  }
+}
